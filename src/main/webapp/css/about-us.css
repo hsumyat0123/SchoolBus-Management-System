@@ -1,0 +1,225 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800&display=swap");
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+:root{
+    --background-color: #FFD800;
+    --nav-text: #fff;
+    --nav-bg : black;
+    --body-color: #E4E9F7;
+    
+    --side-nav: #010718;
+    --text-color: #FFF;
+    --search-bar: #F2F2F2;
+    --search-text: #010718;
+}
+body {
+    height: auto;
+    position: relative;
+    background-color: var(--background-color);
+    color: rgb(0, 0, 0);
+}
+
+header {
+    position: sticky;
+    top: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 80px;
+    color: var(--nav-text);
+    background-color: var(--nav-bg);
+    padding: 0;
+    z-index: 1000;
+}
+
+header .logo{
+    color:rgb(255, 204, 0);
+    padding: 1rem;
+    margin-left: 5rem;
+ }
+
+ header .logo span{
+ color:white;
+ font-size: 2rem;
+ }
+
+header .nav-bar ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    flex-basis:50%;
+    margin-right: 150px;
+}
+
+.nav-bar ul li {
+    padding: 1rem;
+    font-size: 20px;
+    position: relative; /* Important for dropdown positioning */
+    transition:left 0.3s;
+}
+
+.nav-bar ul li a {
+    padding: 0.5rem 1rem;
+    border: 2px solid transparent;
+    position: relative;
+    text-decoration: none;
+    color: var(--nav-text);
+    transition:0.3s;
+}
+
+.nav-bar    ul li a:hover{
+    border-top-color: rgb(255, 204, 0);
+    border-bottom-color:rgb(255, 204, 0) ;
+    color:rgb(255, 204, 0);
+}
+
+ header span{
+        color:white;
+    }
+
+.about-us{
+    width:auto;
+    height:100vh;
+    padding: 10px;
+    margin-left: 10%;
+    margin-right: 10%;
+    
+  }
+  .about-us .title{
+      font-size:60px;
+      text-align:center;
+      margin:30px;
+      color:black;
+      }
+   .row .column{
+    float: left;
+    width: 50%;
+    padding: 5px;
+    height: 60vh; 
+   
+  }
+  
+  .about-us img{
+      width: 90%;
+      height: 94%;
+      margin:auto;
+      border:2px solid rgb(249, 215, 105);
+      box-shadow: 0 0 5px rgb(249, 215, 105),0 0 25px rgb(249, 215, 105) ;
+      border-radius: 5em;
+      transition: 0.5s ease;
+
+  }
+  
+  .about-us img:hover{
+      border:2px solid #0f0f0e;
+      box-shadow: 0 0 5px #161514,0 0 25px #070706 ;
+      transition: 0.5s, transform 0.5s;
+
+}
+  .row h2{
+    font-size: 40px;
+    margin-top:10px;
+    color: black;
+}
+  
+.row p{
+  font-size:20px;
+  margin-top:20px;
+  
+  
+  }
+
+/* for footer */
+.footer{
+    height: 30vh;
+}
+footer {
+    background-color: #080809;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 10vh;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-column img{
+    width: 60px;
+    height: 60px;
+}
+.footer-column p{
+    color: white;
+}
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+    margin: 20px;
+}
+
+.footer-column h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: white;
+
+}
+
+.footer-column ul {
+    list-style-type: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a{
+    color: white;
+    text-decoration: none;
+}
+
+.footer-column ul li a:hover {
+    color: #007bff;
+}
+
+.logo-section .logo {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.social-icons {
+    display: flex;
+    margin-top: 0.5rem;
+    padding-left:200px;
+      }
+.social-icons a {
+    width: 35px;
+    height: 35px;
+    border-radius: 5px;
+    background: linear-gradient(45deg, #cfa92a, #97905f);
+    color: #fff;
+    text-align: center;
+    line-height: 35px;
+    margin-right: 1.5rem;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #007bff;
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    border-top: 1px solid #dee2e6;
+    padding-top: 20px;
+    color: white;
+}
+/* for footer */
