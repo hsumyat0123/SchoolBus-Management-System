@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Student | Register</title>
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<link rel="shortcut icon" href="images/174237.png" type="x-icon">
+</head>
+<body>
+	<header>
+       <h2 class="logo"><span>Smart</span>School Transporation<i class="fa-solid fa-bus"></i></h2>
+            <div class="nav-bar">
+                <ul class="nav-link" > 
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-us.html">About us</a></li>
+                    <li><a href="route.jsp">Route</a></li>
+                    <li><a href="payment.html">Payment</a></li>
+                    <li><a href="contact-us.html">Contact us</a></li>
+                    <li><a href="adminLogin.html" id="adminLoginLink">Login</a></li>
+                </ul>
+        </div>
+        
+    </header>
+    <section class="register">
+        <div class="container">
+            <div class="image-column">
+                <img src="images/re.webp" alt="Register Image">
+            </div>
+            <div class="form-column">
+                <h2>Register</h2>
+                <form action="studentDataServlet" method="post" id="myForm" name="myForm" onsubmit="return validateForm()">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="rollno">Roll No.</label>
+                        <input type="text" id="rollno" name="rollno" placeholder="Enter Roll No">
+                    </div>
+                    <div class="form-group">
+                        <label for="year">Year</label>
+                        <select id="year" name="year">
+                            <option selected disabled>Select Academic Year</option>
+                            <option>First Year</option>
+                            <option>Second Year</option>
+                            <option>Third Year</option>
+                            <option>Fourth Year</option>
+                            <option>Fifth Year</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="gender">Gender: 
+                            <input type="radio" name="gender" value="Male"> Male
+                            <input type="radio" name="gender" value="Female"> Female
+                        </label>
+                    </div>                    
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="09-000-000-000">
+                    </div>
+                    <div class="form-group">
+                        <label for="routeSelect">Select Route</label>
+                        <select id="routeSelect" name="route">
+                            <option value="">Select Route</option>
+                            <option value="Route1">Route 1</option>
+                            <option value="Route2">Route 2</option>
+                            <option value="Route3">Route 3</option>
+                            <option value="Route4">Route 4</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Address</label>
+                        <textarea id="address" name="address" placeholder="Enter Address" style="height:80px;"></textarea>
+                    </div>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Modal -->
+        <div id="driverInfoModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal()">&times;</span>
+                <h2>Check Route</h2>
+                <form>
+                    <div class="route">
+                        <label for="driverName">Driver Name</label>
+                        <input type="text" id="driverName" name="driverName" readonly>
+                    </div>
+                    <div class="route">
+                        <label for="licenceNumber">Driver Licence</label>
+                        <input type="text" id="licenceNumber" name="licenceNumber" readonly>
+                    </div>
+                    <div class="route">
+                        <label for="carType">Car Type</label>
+                        <input type="text" id="carType" name="carType" readonly>
+                    </div>
+                    <div class="route">
+                        <label for="route">Route</label>
+                        <input type="text" id="route" name="route" readonly>
+                    </div>
+                    <div class="route">
+                        <label for="rstart">Route Start</label>
+                        <input type="text" id="rstart" name="rstart" readonly>
+                    </div>
+                    <div class="route">
+                        <label for="rend">Route End</label>
+                        <input type="text" id="rend" name="rend" readonly>
+                    </div>
+                    <div class="route">
+                        <label for="seatCapacity">Seat Capacity</label>
+                        <input type="text" id="seatCapacity" name="seatCapacity" readonly>
+                    </div>
+                    <div class="route">
+                        <label for="availableSeats">Available Seats</label>
+                        <input type="text" id="availableSeats" name="availableSeats" readonly>
+                    </div>
+                    <!-- 
+                    <div class="route">
+                        <label for="phone">Phone Number</label>
+                        <input type="text" id="phone" name="phone" readonly>
+                    </div>
+                     -->
+                    <div class="route">
+                        <label for="fee">Fee</label>
+                        <input type="text" id="fee" name="fee" readonly>
+                    </div>
+                    <div class="route">
+                        <label for="map">Map</label>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3703.0188117832304!2d98.69006727483234!3d12.464453687806287!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30fbbac4a940b3c5%3A0xfc8423e9db112e26!2z4YCA4YC94YCU4YC64YCV4YC74YCw4YCQ4YCs4YCQ4YCA4YC54YCA4YCe4YCt4YCv4YCc4YC6ICjhgJnhgLzhgK3hgJDhgLop!5e1!3m2!1smy!2smm!4v1724962221879!5m2!1smy!2smm" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </form>
+            </div>
+        </div>
+    
+    </section>
+	 <!-- for footer -->
+  <section class="footer">
+    <footer>
+       <div class="footer-container">
+           <div class="footer-column">
+               <img src="./images/174237.png" alt="Your Logo" class="logo">
+               <p>Join our vibrant online community and stay connected with the latest updates, news, and insights from Group-I. Follow us on</p>
+               <div class="social-icons">
+                   <a href="#"><i class="fab fa-facebook-f"></i></a>
+                   <a href="#"><i class="fab fa-twitter"></i></a>
+                 
+                   <a href="#"><i class="fab fa-instagram"></i></a>
+               </div>
+           </div>
+           <div class="footer-column">
+               <h3>Quick Links</h3>
+               <ul>
+                   <li><a href="index.html">Home</a></li>
+                   <li><a href="about-us.html">About</a></li>
+                   <li><a href="route.jsp">Route</a></li>
+                   <li><a href="payment.html">Payment</a></li>
+                   <li><a href="contact-us.html">Coutact us</a></li>
+               </ul>
+           </div>
+           
+       </div>
+       <div class="footer-bottom">
+           <p>School Bus Developed By Group-I</p>
+       </div>
+   </footer>
+   </section>
+    <script>
+        const routeData = {
+            "Route1": {
+                "name": "U Myo Zin Aung",
+                "drLicen": "E/00200/21",
+                "car": "Toyota Townace",
+                "route": "Route 1",
+                "start": "Myeik Taung - Set Win - Toe Chet",
+                "end": "University of Computer Studies Myeik",
+                "seatCapacity": "20",
+                "availableSeats": "10",
+                //"phone": "09404578419",
+                "fee": "60000"
+            },
+            "Route2": {
+                "name": "U Yu Kyaing",
+                "drLicen": "D/00010/09",
+                "car": "Toyata Townace",
+                "route": "Route 2",
+                "start": "Kan Khung - Bayar Ngar Hsuu - Kan Phyar",
+                "end": "University of Computer Studies Myeik",
+                "seatCapacity": "20", 
+                "availableSeats": "15",
+                //"phone": "09666618507",
+                "fee": "60000"
+            },
+            "Route3": {
+                "name": "U Thet Naing",
+                "drLicen": "B/00138/15",
+                "car": "Mazda Bongo",
+                "route": "Route 3",
+                "start": "Tep Pyin - Kaw Late - Ka Lwin",
+                "end": "University of Computer Studies Myeik",
+                "seatCapacity": "20",
+                "availableSeats": "10",
+                //"phone": "09422227289",
+                "fee": "60000"
+            },
+            "Route4": {
+                "name": "U Chan Myae Naing",
+                "drLicen": "B/00005/11",
+                "car": "Mazda Bongo",
+                "route": "Route 4",
+                "start": "Saung Chaung - Ngwe Pa Lae - Shew Bay",
+                "end": "University of Computer Studies Myeik",
+                "seatCapacity": "20",
+                "availableSeats": "10",
+                //"phone": "09422197730",
+                "fee": "60000"
+            }
+        };
+
+        document.getElementById('routeSelect').addEventListener('change', function() {
+            const selectedRoute = this.value;
+            if (selectedRoute) {
+                const modal = document.getElementById('driverInfoModal');
+                const data = routeData[selectedRoute];
+
+                document.getElementById('driverName').value = data.name;
+                document.getElementById('licenceNumber').value = data.drLicen;
+                document.getElementById('carType').value = data.car;
+                document.getElementById('route').value = data.route;
+                document.getElementById('rstart').value = data.start;
+                document.getElementById('rend').value = data.end;
+                document.getElementById('seatCapacity').value = data.seatCapacity;
+                document.getElementById('availableSeats').value = data.availableSeats;
+                //document.getElementById('phone').value = data.phone;
+                document.getElementById('fee').value = data.fee;
+
+                modal.style.display = "block";
+            }
+        });
+
+        function closeModal() {
+            document.getElementById('driverInfoModal').style.display = "none";
+        }
+
+    </script>
+    <script src="js/adcheck.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
