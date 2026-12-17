@@ -1,0 +1,13 @@
+﻿/build/
+/bin/
+/target/
+/.metadata/
+/.settings/
+*.bak
+*.class
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
