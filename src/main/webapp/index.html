@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home</title>
+    <link rel="stylesheet" href="css/style1.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link href='https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="shortcut icon" href="images/174237.png" type="x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <section class="welcome">
+    <header>
+       <h2 class="logo"><span>Smart</span>School Transporation<i class="fa-solid fa-bus"></i></h2>
+            <div class="nav-bar">
+                <ul class="nav-link" > 
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-us.html">About us</a></li>
+                    <li><a href="route.jsp">Route</a></li>
+                    <li><a href="payment.html">Payment</a></li>
+                    <li><a href="contact-us.html">Contact us</a></li>
+                    <li><a href="adminLogin.html" id="adminLoginLink">Login</a></li>
+                </ul>
+        </div>
+        
+    </header>
+   
+    <section class="text" id="text">
+        <div class="text-content">
+          <h3>Hello!!</h3>
+          <h1>Welcome to <br>School Bus Website</h1>
+        
+          
+          <div class="button">
+             
+            <link rel="preconnect" href="https://fonts.gstatic.com">
+            <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:wght@700&display=swap" rel="stylesheet">
+            <a href="register.html" class="register-button">Register</a>
+   
+        </div>
+        </div>
+          <!-- for blob image -->
+         <div class="blob">
+          <img src="./images/2089884.png" alt="Blob Image" class="blob-image">
+      </div>
+      </section>
+    </section>
+
+
+    <!-- over services -->
+    <section class="last-part">
+        <h1>Overview of Services</h1>
+        <div class="services">
+            <div class="row1">
+            <div class="service-item">
+                <h3>Planning Efficient Routing</h3>
+                <p>Neighborhoods and routes are managed and planned to streamline traffic, saving time and effort.</p>
+            </div>
+            <div class="service-item">
+                <h3>Driver Conflict Resolution</h3>
+                <p>Facilitates settlement of problems and suggestions between driver and students.</p>
+            </div>
+        </div>
+       <div class="row2">
+        <img class="bus-image" src="./images/174237.png" alt="Bus Image">
+       </div>
+        <div class="row3">
+            <div class="service-item">
+                <h3>SAFETY</h3>
+                <p>Our school buses are well-maintained and safe for students. Our drivers are also highly disciplined.</p>
+            </div>
+            <div class="service-item">
+                <h3>ONLINE PAYMENT</h3>
+                <p>We accept all kinds of online payments including K-pay,Wave pay and others.</p>
+            </div>
+        </div>
+        </div>
+       
+    </section>
+ <!-- over services -->
+
+
+ <!-- for image card -->
+
+<div class="image_card">
+<h2>Available Car That We Use</h2>     
+<div class="carousel">
+    
+    <div class="carousel-items">
+        <div class="carousel-item">
+            <img src="./images/ava1.jpg" alt="">
+        </div>
+        <div class="carousel-item">
+            <img src="./images/ava3.webp" alt="">
+        </div>
+        <div class="carousel-item">
+            <img src="./images/ava2.jpg" alt="">
+        </div>
+        <div class="carousel-item">
+            <img src="./images/ava4.jpg" alt="">
+        </div>
+    </div>
+</div>
+
+</div>
+</div>
+<!-- for image card -->
+    
+    <section class="icon-route">
+    <!-- icon -->
+    <div class="icon">
+        <div class="icon-container">
+            <div class="icon-item">
+                <ion-icon name="trail-sign"></ion-icon><br>
+                <input type="text" id="routeCountbox" readonly>
+                <p>ROUTES</p>
+            </div>
+            <div class="icon-item">
+                <ion-icon name="bus"></ion-icon><br>
+                <input type="text" id="busCountbox" readonly>
+                <p>BUS</p>
+            </div>
+            <div class="icon-item">
+                <ion-icon name="school"></ion-icon><br>
+                <input type="text" id="studentCountbox" readonly>
+                <p>STUDENTS</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- route table -->
+    <main class="table" id="customers_table">
+        <section class="table__header">
+            <h1>Available Bus Route</h1>
+            <div class="input-group">
+                <input type="search" id="routeSearch" placeholder="Search the route...">
+                <ion-icon name="search"></ion-icon>
+            </div>
+        </section>
+        <section class="table__body">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Route-No</th>
+                        <th>Route-Address</th>
+                        <th>Type of Car</th>
+                        <th>Capacity Seats</th>
+                        <th>Available Seats</th>
+                        <th>Fee</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Rows will be inserted here by JavaScript -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+</section>
+ <!-- for footer -->
+  <section class="footer">
+ <footer>
+    <div class="footer-container">
+        <div class="footer-column">
+            <img src="./images/174237.png" alt="Your Logo" class="logo">
+            <p>Join our vibrant online community and stay connected with the latest updates, news, and insights from Group-I. Follow us on</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+              
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about-us.html">About Us</a></li>
+                <li><a href="route.jsp">Route</a></li>
+                <li><a href="payment.html">Payment</a></li>
+                <li><a href="contact-us.html">Contact us</a></li>
+            </ul>
+        </div>
+        
+    </div>
+    <div class="footer-bottom">
+        <p>&copy;2024 School Bus System by Group-I. All rights reserved</p>
+    </div>
+</footer>
+</section>
+<!-- for footer -->
+
+
+    <script src="js/card.js"></script>
+    <script src="js/adcheck.js"></script>
+   <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>
