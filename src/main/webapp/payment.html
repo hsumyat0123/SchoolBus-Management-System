@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+</head>
+    <link rel="stylesheet" href="css/payment.css">
+    <link rel="shortcut icon" href="images/174237.png" type="x-icon">
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link href='https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<body>
+
+    <header>
+        <h2 class="logo"><span>Smart</span>School Transporation<i class="fa-solid fa-bus"></i></h2>
+             <div class="nav-bar">
+                 <ul class="nav-link" > 
+                     <li><a href="index.html">Home</a></li>
+                     <li><a href="about-us.html">About us</a></li>
+                     <li><a href="route.jsp">Route</a></li>
+                     <li><a href="payment.html">Payment</a></li>
+                     <li><a href="contact-us.html">Contact us</a></li>
+                     <li><a href="adminLogin.html" id="adminLoginLink">Login</a></li>
+                 </ul>
+         </div>
+     </header>
+
+     <div class="payment-container">
+        <form action="paymentServlet" method="post" class="payment-form" id="paymentForm">
+            <h2>Payment</h2>
+
+            <label for="Student-name">Student Name</label>
+            <input type="text" id="payer-name" name="stuname" placeholder="Enter Name" required>
+
+            <label for="Route">Route-no</label>
+            <input type="text" id="route" name="route" placeholder="Enter Route Number" required>
+
+            <label for="fee">Fee</label>
+            <input type="text" id="fee" name="fee" placeholder="Fee" required>
+
+            <label for="payType">Payment Type</label>
+            <div class="payment-options">
+                <input type="radio" id="cash" name="payType" value="cash">
+                <label for="cash">Cash</label>
+
+                <input type="radio" id="online" value="online">
+                <label for="online">Online Pay</label>
+            </div>
+
+            <!-- Cash payment options -->
+            <div id="cashOptions" style="display: none;">
+                <p>Call us at: <strong>09 44562 6064</strong></p>
+                <button type="button" id="cashOkButton">OK</button>
+            </div>
+
+            <!-- Online payment options -->
+            <div id="onlineOptions" style="display: none;">
+                <label for="onlineMethod">Select Payment Method</label>
+                <div class="payment-methods">
+                    <input type="radio" id="kpay" name="payType" value="kpay">
+                    <label for="kpay">Kpay</label>
+                    
+                    <input type="radio" id="wavepay" name="payType" value="wavepay">
+                    <label for="wavepay">Wavepay</label>
+                    
+                    <input type="radio" id="uabpay" name="payType" value="uabpay">
+                    <label for="uabpay">UAB Pay</label>
+                </div>
+
+                <label for="phone-number">Phone Number</label>
+                <input type="text" id="phone-number" placeholder="Enter Phone Number" required>
+
+                <button type="submit" id="onlineOkButton">Pay Now</button>
+            </div>
+        </form>
+    </div>
+    <!-- for payment -->
+    
+         <!-- for footer -->
+      <section class="footer">
+        <footer>
+           <div class="footer-container">
+               <div class="footer-column">
+                   <img src="images/174237.png" alt="Your Logo" class="logo">
+                   <p>Join our vibrant online community and stay connected with the latest updates, news, and insights from Group-I. Follow us on</p>
+                   <div class="social-icons">
+                       <a href="#"><i class="fab fa-facebook-f"></i></a>
+                       <a href="#"><i class="fab fa-twitter"></i></a>
+                     
+                       <a href="#"><i class="fab fa-instagram"></i></a>
+                   </div>
+               </div>
+               <div class="footer-column">
+                   <h3>Quick Links</h3>
+                   <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-us.html">About us</a></li>
+                    <li><a href="route.jsp">Route</a></li>
+                    <li><a href="payment.html">Payment</a></li>
+                    <li><a href="contact-us.html">Contact us</a></li>
+                   </ul>
+               </div>
+               
+           </div>
+           <div class="footer-bottom">
+               <p>&copy;2024 School Bus System by Group-I. All rights reserved</p>
+           </div>
+       </footer>
+       </section>
+       <!-- for footer -->
+       <script src="js/adcheck.js"></script>
+<script src="js/payment.js"></script>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>
