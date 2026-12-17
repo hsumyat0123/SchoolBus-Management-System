@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<element>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd" id="WebApp_ID" version="4.0">
+  <display-name>SchoolBus</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+    <welcome-file>register.jsp</welcome-file>
+  </welcome-file-list>
+  
+  <servlet>
+  <servlet-name>adminCheckServlet</servlet-name>
+  <servlet-class>coder1.adminCheckServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>adminCheckServlet</servlet-name>
+  <url-pattern>/adminCheckServelt</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>studentDataServlet</servlet-name>
+  <servlet-class>coder.studentDataServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>studentDataServlet</servlet-name>
+  <url-pattern>/studentDataServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>driverDataServlet</servlet-name>
+  <servlet-class>coder2.driverDataServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>driverDataServlet</servlet-name>
+  <url-pattern>/driver</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>deleteDriverServlet</servlet-name>
+  <servlet-class>coder2.deleteDriverServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>deleteDriverServlet</servlet-name>
+  <url-pattern>/driver</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>updateDriverServlet</servlet-name>
+  <servlet-class>coder2.updateDriverServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>updateDriverServlet</servlet-name>
+  <url-pattern>/updateDriverServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>routeServlet</servlet-name>
+  <servlet-class>coder3.routeServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>routeServlet</servlet-name>
+  <url-pattern>/register</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>paymentServlet</servlet-name>
+  <servlet-class>coder3.paymentServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>paymentServlet</servlet-name>
+  <url-pattern>/paymentServlet</url-pattern>
+  </servlet-mapping>
+</web-app>
+</element>
