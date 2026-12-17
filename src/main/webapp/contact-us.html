@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="css/contact-us.css" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="shortcut icon" href="images/174237.png" type="x-icon">
+    <link href='https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  </head>
+  <body>
+
+    <header>
+        <h2 class="logo"><span>Smart</span>School Transporation<i class="fa-solid fa-bus"></i></h2>
+             <div class="nav-bar">
+                 <ul class="nav-link" > 
+                     <li><a href="index.html">Home</a></li>
+                     <li><a href="about-us.html">About us</a></li>
+                     <li><a href="route.jsp">Route</a></li>
+                     <li><a href="payment.html">Payment</a></li>
+                     <li><a href="contact-us.html">Contact us</a></li>
+                     <li><a href="adminLogin.html" id="adminLoginLink">Login</a></li>
+                 </ul>
+         </div>
+     </header>
+    <div class="container">
+      <div class="form">
+        <div class="contact-info">
+          <h3 class="title">Let's get in touch</h3>
+          <p class="text">
+            Want to know more about our services? Contact us via phone or email for quick assistance.
+          </p>
+
+          <div class="info">
+            <div class="information">
+              <img src="./images/location-icon.webp" class="icon" alt="" />
+              <p>Htone Bo(7), KanPhyar, Myeik </p>
+            </div>
+            <div class="information">
+              <img src="./images/mail-icon.png" class="icon" alt="" />
+              <p>admin@gmail.com</p>
+            </div>
+            <div class="information">
+              <img src="./images/phone-icon.jpg" class="icon" alt="" />
+              <p>09445626064</p>
+            </div>
+          </div>
+
+          
+            <div class="social-media">
+              <p>Connect with us :</p>
+              <div class="social-icons">
+                <a href="#">
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#">
+                  <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#">
+                  <i class="fab fa-instagram"></i>
+                </a>
+              </div>
+            </div>
+          
+        </div>
+
+        <div class="contact-form">
+          <form action="#" autocomplete="off" id="contactForm"  method="post">
+            <h3 class="title">Contact us</h3>
+            <div class="input-container">
+              <input type="text" name="name" class="input" />
+              <label for="">Username</label>
+              <span>Username</span>
+            </div>
+            <div class="input-container">
+              <input type="email" name="email" class="input" />
+              <label for="">Email</label>
+              <span>Email</span>
+            </div>
+            <div class="input-container">
+              <input type="tel" name="phone" class="input" />
+              <label for="">Phone</label>
+              <span>Phone</span>
+            </div>
+            <div class="input-container textarea">
+              <textarea name="message" class="input"></textarea>
+              <label for="">Message</label>
+              <span>Message</span>
+            </div>
+            <button class="btn" type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- for footer -->
+  <section class="footer">
+    <footer>
+       <div class="footer-container">
+           <div class="footer-column">
+               <img src="./images/174237.png" alt="Your Logo" class="logo">
+               <p>Join our vibrant online community and stay connected with the latest updates, news, and insights from Group-I. Follow us on</p>
+               <div class="social-icons">
+                   <a href="#"><i class="fab fa-facebook-f"></i></a>
+                   <a href="#"><i class="fab fa-twitter"></i></a>
+                 
+                   <a href="#"><i class="fab fa-instagram"></i></a>
+               </div>
+           </div>
+           <div class="footer-column">
+               <h3>Quick Links</h3>
+               <ul>
+                   <li><a href="index.html">Home</a></li>
+                   <li><a href="about-us.html">About Us</a></li>
+                   <li><a href="route.jsp">Route</a></li>
+                   <li><a href="payment.html">Payment</a></li>
+                  <li><a href="contact-us.html">Contact us</a></li>
+               </ul>
+           </div>
+           
+       </div>
+       <div class="footer-bottom">
+           <p>&copy;2024 School Bus System by Group-I. All rights reserved</p>
+       </div>
+   </footer>
+   </section>
+   <!-- for footer -->
+    <script src="js/contact-us.js"></script>
+    <script src="js/adcheck.js"></script>
+  </body>
+</html>
